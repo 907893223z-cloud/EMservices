@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>待办 + 番茄钟 + Markdown</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>待办清单 · 25/5 番茄钟 · Markdown 预览</h1>
+  </header>
+
+  <main class="layout">
+    <section class="panel todo-panel">
+      <header class="panel__header">
+        <h2>待办清单</h2>
+      </header>
+      <div class="todo__input-row">
+        <input id="todo-input" type="text" placeholder="输入待办..." aria-label="待办输入">
+        <button id="todo-add-btn" type="button">添加</button>
+      </div>
+      <ul id="todo-list" class="todo__list"></ul>
+    </section>
+
+    <section class="panel timer-panel">
+      <header class="panel__header">
+        <h2>25/5 番茄钟</h2>
+      </header>
+      <div class="timer__status">
+        <span id="timer-mode">工作</span>
+        <span id="timer-display">25:00</span>
+      </div>
+      <div class="timer__controls">
+        <button id="timer-start-btn" type="button">开始</button>
+        <button id="timer-pause-btn" type="button">暂停</button>
+        <button id="timer-reset-btn" type="button">重置</button>
+      </div>
+    </section>
+
+    <section class="panel notes-panel">
+      <header class="panel__header">
+        <h2>Markdown 笔记</h2>
+      </header>
+      <div class="notes__editor">
+        <textarea id="notes-input" placeholder="# 记录你的笔记"></textarea>
+      </div>
+      <div class="notes__preview" id="notes-preview">
+        <p>预览区域</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js" defer></script>
+  <script>
+    // 防止闪烁的极简初始化，可按需移除
+  </script>
+</body>
+</html>
